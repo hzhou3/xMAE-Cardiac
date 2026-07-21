@@ -59,6 +59,11 @@ Our model is built with Python 3.10+ with NVIDIA H200 GPUs; Please follow `Docke
 0. `eval_sample_notebook.ipynb`: a minimal example to build, load our model and eval it with provided sample data. Please follow `requirements.txt` to install packages.
 
 
+#### TODOs
+- [x] Initial pretraining code release
+- [x] Sample evaluation data and script release
+- [ ] Plotting scripts
+
 ---
 
 ## 📖 Cite
