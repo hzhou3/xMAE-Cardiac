@@ -1,4 +1,4 @@
-# An ECG-informed wearable photoplethysmography foundation model for precise heart rate variability estimation and cardiac rhythm assessment (under review)
+# ECG-informed pretraining enables precise cardiac assessment from wearable photoplethysmography (under review)
 
 
 ![see below](misc/arch.png)
