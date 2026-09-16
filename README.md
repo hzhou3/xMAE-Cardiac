@@ -21,16 +21,16 @@
 │   └── xmae.yaml                # config used during pretraining
 ├── preprocessing
 │   └── process.py               # code to pre-process MCMED dataset
-├── utils
+├── utils/
+│   ├── model_arch/
+│       └── xmae.py              # full detailed definition of the model
 │   ├── helper_callbacks.py      # callback helpers during pretraining
 │   ├── helper_dataloader.py     # dataloader
 │   ├── helper_general.py        # helper functions
 │   ├── helper_logger.py         # logger functions
 │   ├── helper_models.py         # model loader
 │   ├── helper_read_h5.py        # MCMED is preprocessed and saved in h5, this is the same to read it.
-│   └── helper_trainer.py        # trainer functions, including optimizer, evaluation per epoch, etc
-├── model_arch
-│   └── xmae.py                  # full detailed definition of the model
+│   └── helper_trainer.py        # trainer functions, including optimizer, evaluation per epoch, etc        
 ├── Dockerfile                   # Dockerfile that is used for reproduce the dev environment
 ├── eval_sample_notebook.ipynb   # this is a sample notebook where pretrained model can be loaded and sample data is provided
 ├── pretrain.py                  # main entry point for pretraining
