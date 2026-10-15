@@ -73,7 +73,7 @@ This work is built upon our previous project, and if you find this repo or our p
 
 
 ```
-@misc{xmae-long-window,
+@misc{xmae-cardiac,
       title={An ECG-informed wearable photoplethysmography foundation model for precise heart rate variability estimation and cardiac rhythm assessment}, 
       author={Hao Zhou, Sharanya Arcot Desai, etc},
       year={2026}, 
