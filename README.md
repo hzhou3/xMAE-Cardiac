@@ -1,11 +1,5 @@
 # ECG-informed pretraining enables precise cardiac assessment from wearable photoplethysmography (under review)
 
-**Overview of the work.**
-**a**, Accurate HRV estimation requires precise cardiac timing conventionally derived from ECG; wearable PPG brings passive and scalable monitoring into daily life, but its pulse intervals are altered by variable vascular propagation. 
-**b**, xMAE learns ECG-relevant cardiac timing by reconstructing masked ECG from paired 30-s ECG--PPG recordings. Schematic adapted from our prior work~\cite{xmae}.
-**c**, Evaluation across independent wearable cohorts, devices and geographical regions.
-**d**, After pretraining, the PPG encoder supports PPG-only HRV estimation, cardiac rhythm classification and opportunistic AFib-like episode discovery, as well as age and hypertension phenotyping.
-
 ---
 
 ### 🛠️ Building from scratch
